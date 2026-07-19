@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CodeBuddy Certificate</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+
+.certificate-page{
+padding:80px 20px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+.certificate-box{
+
+max-width:1000px;
+width:100%;
+
+background:white;
+color:black;
+
+padding:60px;
+
+border:10px solid #9cff57;
+
+text-align:center;
+
+box-shadow:0 0 40px rgba(156,255,87,.5);
+
+}
+
+.certificate-logo{
+
+width:120px;
+margin-bottom:20px;
+
+}
+
+.certificate-title{
+
+font-size:32px;
+color:#111;
+margin-bottom:30px;
+
+}
+
+.certificate-subtitle{
+
+font-size:12px;
+margin-bottom:40px;
+
+}
+
+.student-name{
+
+font-size:36px;
+color:#4caf50;
+margin:30px 0;
+
+border-bottom:3px solid #4caf50;
+display:inline-block;
+padding-bottom:15px;
+
+}
+
+.course-name{
+
+font-size:18px;
+margin-top:20px;
+margin-bottom:30px;
+
+}
+
+.certificate-text{
+
+font-size:12px;
+line-height:2.2;
+
+}
+
+.certificate-footer{
+
+display:flex;
+justify-content:space-between;
+margin-top:60px;
+flex-wrap:wrap;
+gap:30px;
+
+}
+
+.signature{
+
+text-align:center;
+}
+
+.signature-line{
+
+width:220px;
+border-top:2px solid black;
+margin-bottom:10px;
+
+}
+
+.print-btn{
+
+margin-top:40px;
+padding:15px 30px;
+
+background:#9cff57;
+border:none;
+
+font-family:'Press Start 2P', cursive;
+
+cursor:pointer;
+
+}
+
+.print-btn:hover{
+
+box-shadow:0 0 20px #9cff57;
+
+}
+
+@media(max-width:768px){
+
+.certificate-box{
+
+padding:30px;
+
+}
+
+.student-name{
+
+font-size:22px;
+
+}
+
+.certificate-title{
+
+font-size:20px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+    
+
+<div class="animated-bg">
+
+    <div class="gradient"></div>
+
+    <div class="particles">
+        <span>&lt;/&gt;</span>
+        <span>{ }</span>
+        <span>01</span>
+        <span>AI</span>
+        <span>CSS</span>
+        <span>JS</span>
+        <span>PY</span>
+    </div>
+
+</div>
+
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="image/logo.png" alt="CodeBuddy">
+
+<h2>CodeBuddy</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="playground.html">Playground</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<button id="theme-btn">🌙</button>
+
+</nav>
+
+<!-- CERTIFICATE -->
+
+<section class="certificate-page">
+
+<div class="certificate-box">
+
+<img src="image/logo.png"
+alt="CodeBuddy Logo"
+class="certificate-logo">
+
+<h1 class="certificate-title">
+CERTIFICATE OF ACHIEVEMENT
+</h1>
+
+<p class="certificate-subtitle">
+This certificate is proudly presented to
+</p>
+
+<h2 class="student-name">
+YOUR NAME
+</h2>
+
+<p class="certificate-text">
+
+For successfully completing the
+CodeBuddy Learning Program and
+demonstrating dedication, creativity,
+and excellence in coding education.
+
+</p>
+
+<h3 class="course-name">
+🏆 Web Development Master Track
+</h3>
+
+<p class="certificate-text">
+
+HTML • CSS • JavaScript • Python • C • PHP
+
+</p>
+
+<div class="certificate-footer">
+
+<div class="signature">
+
+<div class="signature-line"></div>
+
+<p>Instructor</p>
+
+</div>
+
+<div class="signature">
+
+<div class="signature-line"></div>
+
+<p>Founder - CodeBuddy</p>
+
+</div>
+
+</div>
+
+<button class="print-btn"
+onclick="window.print()">
+
+🖨 PRINT CERTIFICATE
+
+</button>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<img src="image/logo.png" alt="CodeBuddy">
+
+<h3>CodeBuddy</h3>
+
+<p>
+Learn Code. Build Future.
+</p>
+
+<p>
+© 2026 CodeBuddy. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

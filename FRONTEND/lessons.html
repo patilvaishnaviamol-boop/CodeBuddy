@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CodeBuddy - Lessons</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+
+.lesson-container{
+padding:80px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.lesson-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.lesson-card{
+
+background:#101522;
+border:3px solid #9cff57;
+
+padding:30px;
+
+transition:.3s;
+
+}
+
+.lesson-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:0 0 20px #9cff57;
+
+}
+
+.lesson-card h3{
+
+color:#9cff57;
+margin-bottom:20px;
+
+}
+
+.lesson-card p{
+
+font-size:10px;
+line-height:2;
+
+margin-bottom:20px;
+
+}
+
+.lesson-btn{
+
+display:inline-block;
+
+padding:12px 20px;
+
+background:#9cff57;
+color:black;
+
+text-decoration:none;
+
+font-size:10px;
+
+}
+
+.lesson-btn:hover{
+
+box-shadow:0 0 15px #9cff57;
+
+}
+
+.progress-section{
+
+max-width:900px;
+margin:auto;
+
+background:#101522;
+
+border:3px solid #00ff99;
+
+padding:40px;
+
+text-align:center;
+
+}
+
+.progress-bar{
+
+width:100%;
+height:25px;
+
+background:#222;
+
+margin-top:20px;
+
+border:2px solid #00ff99;
+
+}
+
+.progress-fill{
+
+width:35%;
+
+height:100%;
+
+background:#00ff99;
+
+}
+
+</style>
+
+</head>
+
+<body>
+    
+
+<div class="animated-bg">
+
+    <div class="gradient"></div>
+
+    <div class="particles">
+        <span>&lt;/&gt;</span>
+        <span>{ }</span>
+        <span>01</span>
+        <span>AI</span>
+        <span>CSS</span>
+        <span>JS</span>
+        <span>PY</span>
+    </div>
+
+</div>
+
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="image/logo.png" alt="CodeBuddy">
+
+<h2>CodeBuddy</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="lessons.html" class="active">Lessons</a></li>
+<li><a href="playground.html">Playground</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<button id="theme-btn">🌙</button>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<p class="tagline">
+START LEARNING TODAY
+</p>
+
+<h1 class="hero-title">
+LESSONS
+</h1>
+
+<p class="hero-description">
+
+Choose a lesson and continue your
+coding journey with CodeBuddy.
+
+</p>
+
+</section>
+
+<!-- PROGRESS -->
+
+<section class="certificate">
+
+<h2 class="section-title">
+YOUR LEARNING PROGRESS
+</h2>
+
+<div class="progress-section">
+
+<h3>35% Completed</h3>
+
+<div class="progress-bar">
+<div class="progress-fill"></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- LESSONS -->
+
+<div class="lesson-container">
+
+<div class="lesson-grid">
+
+<div class="lesson-card">
+
+<h3>HTML Basics</h3>
+
+<p>
+Learn HTML structure, tags,
+headings, paragraphs and links.
+</p>
+
+<a href="html.html" class="lesson-btn">
+START
+</a>
+
+</div>
+
+<div class="lesson-card">
+
+<h3>CSS Styling</h3>
+
+<p>
+Learn colors, layouts,
+animations and responsive design.
+</p>
+
+<a href="csscourse.html" class="lesson-btn">
+START
+</a>
+
+</div>
+
+<div class="lesson-card">
+
+<h3>JavaScript Basics</h3>
+
+<p>
+Learn variables, loops,
+functions and DOM manipulation.
+</p>
+
+<a href="javascript.html" class="lesson-btn">
+START
+</a>
+
+</div>
+
+<div class="lesson-card">
+
+<h3>Python Programming</h3>
+
+<p>
+Learn Python syntax,
+conditions, loops and projects.
+</p>
+
+<a href="python.html" class="lesson-btn">
+START
+</a>
+
+</div>
+
+<div class="lesson-card">
+
+<h3>C Programming</h3>
+
+<p>
+Master the fundamentals
+of programming with C.
+</p>
+
+<a href="c.html" class="lesson-btn">
+START
+</a>
+
+</div>
+
+<div class="lesson-card">
+
+<h3>PHP Development</h3>
+
+<p>
+Build dynamic websites
+using PHP and MySQL.
+</p>
+
+<a href="php.html" class="lesson-btn">
+START
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- DAILY CHALLENGE -->
+
+<section class="achievements">
+
+<h2 class="section-title">
+DAILY CHALLENGE
+</h2>
+
+<div class="achievement-grid">
+
+<div class="achievement-card">
+Create a webpage using only HTML.
+</div>
+
+<div class="achievement-card">
+Design a colorful card using CSS.
+</div>
+
+<div class="achievement-card">
+Write a JavaScript program to display "Hello World".
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<img src="image/logo.png" alt="CodeBuddy">
+
+<h3>CodeBuddy</h3>
+
+<p>
+Learn Code. Build Future.
+</p>
+
+<p>
+© 2026 CodeBuddy. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

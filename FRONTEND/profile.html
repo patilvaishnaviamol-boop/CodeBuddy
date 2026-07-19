@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CodeBuddy - Profile</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+
+.profile-container{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+
+.profile-card{
+background:#101522;
+border:3px solid #9cff57;
+padding:40px;
+text-align:center;
+margin-bottom:40px;
+}
+
+.profile-avatar{
+width:140px;
+height:140px;
+border-radius:50%;
+border:4px solid #9cff57;
+margin-bottom:20px;
+object-fit:cover;
+}
+
+.profile-name{
+color:#9cff57;
+margin-bottom:15px;
+}
+
+.profile-info{
+font-size:10px;
+line-height:2;
+}
+
+.stats-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.stat-box{
+background:#101522;
+border:3px solid #00ff99;
+padding:25px;
+text-align:center;
+}
+
+.stat-box h3{
+color:#00ff99;
+margin-bottom:15px;
+}
+
+.stat-box p{
+font-size:18px;
+}
+
+.course-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.course-box{
+background:#101522;
+border:3px solid #ff8ad5;
+padding:25px;
+text-align:center;
+}
+
+.course-box h3{
+color:#ff8ad5;
+margin-bottom:15px;
+}
+
+.badge-section{
+margin-top:50px;
+}
+
+.badge-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.badge{
+background:#101522;
+border:3px solid #ffd700;
+padding:20px;
+text-align:center;
+}
+
+.badge-icon{
+font-size:40px;
+margin-bottom:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+    
+
+<div class="animated-bg">
+
+    <div class="gradient"></div>
+
+    <div class="particles">
+        <span>&lt;/&gt;</span>
+        <span>{ }</span>
+        <span>01</span>
+        <span>AI</span>
+        <span>CSS</span>
+        <span>JS</span>
+        <span>PY</span>
+    </div>
+
+</div>
+
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+<img src="image/logo.png" alt="CodeBuddy Logo">
+<h2>CodeBuddy</h2>
+</div>
+
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="playground.html">Playground</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+<button id="theme-btn">🌙</button>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<p class="tagline">
+YOUR LEARNING JOURNEY
+</p>
+
+<h1 class="hero-title">
+PROFILE
+</h1>
+
+<p class="hero-description">
+
+Track your progress, courses,
+badges and achievements.
+
+</p>
+
+</section>
+
+<!-- PROFILE -->
+
+<div class="profile-container">
+
+<div class="profile-card">
+
+<img src="image/profile.png"
+alt="Profile"
+class="profile-avatar">
+
+<h2 class="profile-name">
+Vaishnavi Patil
+</h2>
+
+<p class="profile-info">
+
+Level 5 Developer <br>
+Member Since 2026 <br>
+Learning Path: Full Stack Development
+
+</p>
+
+</div>
+
+<!-- STATS -->
+
+<h2 class="section-title">
+YOUR STATS
+</h2>
+
+<div class="stats-grid">
+
+<div class="stat-box">
+<h3>XP</h3>
+<p>650</p>
+</div>
+
+<div class="stat-box">
+<h3>Courses</h3>
+<p>6</p>
+</div>
+
+<div class="stat-box">
+<h3>Certificates</h3>
+<p>3</p>
+</div>
+
+<div class="stat-box">
+<h3>Streak</h3>
+<p>15 Days</p>
+</div>
+
+</div>
+
+<!-- COURSES -->
+
+<section class="badge-section">
+
+<h2 class="section-title">
+COMPLETED COURSES
+</h2>
+
+<div class="course-grid">
+
+<div class="course-box">
+<h3>HTML</h3>
+<p>Completed ✅</p>
+</div>
+
+<div class="course-box">
+<h3>CSS</h3>
+<p>Completed ✅</p>
+</div>
+
+<div class="course-box">
+<h3>JavaScript</h3>
+<p>In Progress ⏳</p>
+</div>
+
+<div class="course-box">
+<h3>Python</h3>
+<p>In Progress ⏳</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- BADGES -->
+
+<section class="badge-section">
+
+<h2 class="section-title">
+BADGES
+</h2>
+
+<div class="badge-grid">
+
+<div class="badge">
+<div class="badge-icon">🏆</div>
+<p>First Course</p>
+</div>
+
+<div class="badge">
+<div class="badge-icon">🔥</div>
+<p>15 Day Streak</p>
+</div>
+
+<div class="badge">
+<div class="badge-icon">💻</div>
+<p>HTML Master</p>
+</div>
+
+<div class="badge">
+<div class="badge-icon">🎨</div>
+<p>CSS Designer</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- CERTIFICATES -->
+
+<section class="badge-section">
+
+<h2 class="section-title">
+CERTIFICATES
+</h2>
+
+<div class="course-grid">
+
+<div class="course-box">
+<h3>HTML Certificate</h3>
+<a href="certificate.html" class="btn btn-green">
+VIEW
+</a>
+</div>
+
+<div class="course-box">
+<h3>CSS Certificate</h3>
+<a href="certificate.html" class="btn btn-green">
+VIEW
+</a>
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<img src="image/logo.png" alt="CodeBuddy">
+
+<h3>CodeBuddy</h3>
+
+<p>
+Learn Code. Build Future.
+</p>
+
+<p>
+© 2026 CodeBuddy. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>

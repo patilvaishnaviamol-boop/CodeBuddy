@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CodeBuddy - Achievements</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+
+<style>
+
+.level-box{
+max-width:800px;
+margin:auto;
+padding:40px;
+background:#101522;
+border:3px solid #9cff57;
+text-align:center;
+}
+
+.xp-bar{
+width:100%;
+height:30px;
+background:#222;
+border:2px solid #9cff57;
+margin-top:20px;
+}
+
+.xp-fill{
+width:65%;
+height:100%;
+background:#9cff57;
+}
+
+.badge-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.badge-card{
+background:#101522;
+border:3px solid #ff8ad5;
+padding:30px;
+text-align:center;
+transition:.3s;
+}
+
+.badge-card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #ff8ad5;
+}
+
+.badge-icon{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.leaderboard{
+max-width:900px;
+margin:auto;
+background:#101522;
+border:3px solid #00ff99;
+padding:30px;
+}
+
+.player{
+display:flex;
+justify-content:space-between;
+padding:15px;
+border-bottom:1px solid #333;
+}
+
+.player:last-child{
+border:none;
+}
+
+.streak-box{
+max-width:800px;
+margin:auto;
+padding:40px;
+background:#101522;
+border:3px solid #00ff99;
+text-align:center;
+}
+
+</style>
+
+</head>
+
+<body>
+    
+
+<div class="animated-bg">
+
+    <div class="gradient"></div>
+
+    <div class="particles">
+        <span>&lt;/&gt;</span>
+        <span>{ }</span>
+        <span>01</span>
+        <span>AI</span>
+        <span>CSS</span>
+        <span>JS</span>
+        <span>PY</span>
+    </div>
+
+</div>
+
+
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<div class="logo">
+
+<img src="image/logo.png" alt="CodeBuddy">
+
+<h2>CodeBuddy</h2>
+
+</div>
+
+<ul class="nav-links">
+
+<li><a href="index.html">Home</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="lessons.html">Lessons</a></li>
+<li><a href="playground.html">Playground</a></li>
+<li><a href="achievements.html">Achievements</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<button id="theme-btn">🌙</button>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<p class="tagline">
+LEVEL UP YOUR JOURNEY
+</p>
+
+<h1 class="hero-title">
+ACHIEVEMENTS
+</h1>
+
+<p class="hero-description">
+
+Earn XP, unlock badges,
+maintain streaks and become
+a CodeBuddy Champion.
+
+</p>
+
+</section>
+
+<!-- LEVEL -->
+
+<section class="certificate">
+
+<h2 class="section-title">
+YOUR LEVEL
+</h2>
+
+<div class="level-box">
+
+<h3>Level 5 Developer</h3>
+
+<br>
+
+<p>650 XP / 1000 XP</p>
+
+<div class="xp-bar">
+<div class="xp-fill"></div>
+</div>
+
+</div>
+
+</section>
+
+<!-- BADGES -->
+
+<section class="languages">
+
+<h2 class="section-title">
+UNLOCKED BADGES
+</h2>
+
+<div class="badge-grid">
+
+<div class="badge-card">
+<div class="badge-icon">🏆</div>
+<h3>First Lesson</h3>
+<p>Completed first lesson.</p>
+</div>
+
+<div class="badge-card">
+<div class="badge-icon">⚡</div>
+<h3>7 Day Streak</h3>
+<p>Learned for 7 days continuously.</p>
+</div>
+
+<div class="badge-card">
+<div class="badge-icon">🚀</div>
+<h3>Project Builder</h3>
+<p>Built your first project.</p>
+</div>
+
+<div class="badge-card">
+<div class="badge-icon">💻</div>
+<h3>HTML Master</h3>
+<p>Completed HTML Course.</p>
+</div>
+
+<div class="badge-card">
+<div class="badge-icon">🎨</div>
+<h3>CSS Designer</h3>
+<p>Completed CSS Course.</p>
+</div>
+
+<div class="badge-card">
+<div class="badge-icon">🔥</div>
+<h3>JavaScript Hero</h3>
+<p>Completed JavaScript Course.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- STREAK -->
+
+<section class="certificate">
+
+<h2 class="section-title">
+CURRENT STREAK
+</h2>
+
+<div class="streak-box">
+
+<h3>🔥 15 Days</h3>
+
+<br>
+
+<p>
+Keep learning every day
+to maintain your streak.
+</p>
+
+</div>
+
+</section>
+
+<!-- LEADERBOARD -->
+
+<section class="achievements">
+
+<h2 class="section-title">
+TOP LEARNERS
+</h2>
+
+<div class="leaderboard">
+
+<div class="player">
+<span>🥇 Alex</span>
+<span>5200 XP</span>
+</div>
+
+<div class="player">
+<span>🥈 Sarah</span>
+<span>4800 XP</span>
+</div>
+
+<div class="player">
+<span>🥉 Rahul</span>
+<span>4500 XP</span>
+</div>
+
+<div class="player">
+<span>🏅 You</span>
+<span>650 XP</span>
+</div>
+
+</div>
+
+</section>
+
+<!-- MILESTONES -->
+
+<section class="languages">
+
+<h2 class="section-title">
+MILESTONES
+</h2>
+
+<div class="language-grid">
+
+<div class="language-card">
+<h3>10 Lessons</h3>
+<p>Unlock 100 XP</p>
+</div>
+
+<div class="language-card">
+<h3>25 Lessons</h3>
+<p>Unlock Silver Badge</p>
+</div>
+
+<div class="language-card">
+<h3>50 Lessons</h3>
+<p>Unlock Gold Badge</p>
+</div>
+
+<div class="language-card">
+<h3>100 Lessons</h3>
+<p>Unlock Champion Badge</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<img src="image/logo.png" alt="CodeBuddy">
+
+<h3>CodeBuddy</h3>
+
+<p>
+Learn Code. Build Future.
+</p>
+
+<p>
+© 2026 CodeBuddy. All Rights Reserved.
+</p>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
